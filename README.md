@@ -2,7 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24643514.svg)](https://doi.org/10.5281/zenodo.24643514)
 
-**What it costs an AI agent to read the African web, and who shapes the price.**
+**On the median African web page, 98% of the HTML an AI agent reads is markup, not text.**
+
+On the median page, visible text is 2.2% of the tokens in the served HTML; the rest is markup. To find a price, a phone number or a date, Claude Fable 5.2 used 156,725 tokens per correct answer reading served HTML and 10,203 reading the browser's accessibility tree, with no measurable difference in accuracy. The platform that serves a page and the format an agent reads it in move the bill far more than the page's language or country: platform explains about 6 times as much of the variation in markup as country, and the median Wix page here runs to 351,807 tokens.
 
 Original research by [Tom Bruno](https://tbrunoh.github.io/), 28 November 2026. Read the report: [paper/The-Reading-Bill.pdf](paper/The-Reading-Bill.pdf) or the [web version](https://tbrunoh.github.io/reading-bill/).
 
@@ -56,9 +58,9 @@ The author works at Google. This is personal research using public data and publ
 
 ## Cite
 
-Tom Bruno (2026). *The Reading Bill: What It Costs an AI Agent to Read the African Web.* https://tbrunoh.github.io/reading-bill/
+Tom Bruno (2026). *The Reading Bill: On the median African web page, 98% of the HTML an AI agent reads is markup.* https://tbrunoh.github.io/reading-bill/
 
-Data and code: Tom Bruno (2026). The Reading Bill: What It Costs an AI Agent to Read the African Web [Data and code]. Zenodo. https://doi.org/10.5281/zenodo.24643514
+Data and code: Tom Bruno (2026). The Reading Bill: On the median African web page, 98% of the HTML an AI agent reads is markup [Data and code]. Zenodo. https://doi.org/10.5281/zenodo.24643514
 
 ## Licence
 
