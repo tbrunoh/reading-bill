@@ -1,0 +1,1202 @@
+[
+ {
+  "url": "https://www.cloudflare.com/learning/ai/what-are-embeddings",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5704,
+  "chars": 5704,
+  "utf16": 5704,
+  "o200k": 2729
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/sofi-overcomes-malicious-traffic-with-cloudflare",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1547,
+  "bytes": 6229,
+  "chars": 6187,
+  "utf16": 6187,
+  "o200k": 1327
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ai/what-is-lora",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5683,
+  "chars": 5683,
+  "utf16": 5683,
+  "o200k": 2733
+ },
+ {
+  "url": "https://www.cloudflare.com/solutions/platforms",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 961,
+  "bytes": 3858,
+  "chars": 3842,
+  "utf16": 3842,
+  "o200k": 789
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/couponbirds",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2310,
+  "bytes": 9258,
+  "chars": 9238,
+  "utf16": 9238,
+  "o200k": 1825
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/genuine-parts-company",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2353,
+  "bytes": 9515,
+  "chars": 9411,
+  "utf16": 9411,
+  "o200k": 1856
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/cloud/what-is-cspm",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5692,
+  "chars": 5692,
+  "utf16": 5692,
+  "o200k": 2722
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/bank-of-cyprus",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2303,
+  "bytes": 9265,
+  "chars": 9209,
+  "utf16": 9209,
+  "o200k": 1769
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/git-repositories-vs-object-storage-for-managing-application-state",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 527,
+  "bytes": 2107,
+  "chars": 2107,
+  "utf16": 2107,
+  "o200k": 373
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/dns/dns-security",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5686,
+  "chars": 5686,
+  "utf16": 5686,
+  "o200k": 2766
+ },
+ {
+  "url": "https://www.cloudflare.com/products/ai-security-for-apps",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 309,
+  "bytes": 1233,
+  "chars": 1233,
+  "utf16": 1233,
+  "o200k": 265
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/estonian-railways",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 3229,
+  "bytes": 13092,
+  "chars": 12913,
+  "utf16": 12913,
+  "o200k": 2694
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/access-management/what-is-ztna",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5750,
+  "chars": 5750,
+  "utf16": 5750,
+  "o200k": 2734
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ssl/what-is-sni",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5683,
+  "chars": 5683,
+  "utf16": 5683,
+  "o200k": 2740
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/comfortdelgro",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 3283,
+  "bytes": 13176,
+  "chars": 13132,
+  "utf16": 13132,
+  "o200k": 2615
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/dns/glossary/round-robin-dns",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5744,
+  "chars": 5744,
+  "utf16": 5744,
+  "o200k": 2769
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/font-awesome",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1971,
+  "bytes": 7939,
+  "chars": 7883,
+  "utf16": 7883,
+  "o200k": 1559
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/network-layer/what-is-the-control-plane",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5777,
+  "chars": 5777,
+  "utf16": 5777,
+  "o200k": 2767
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/bitso",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2478,
+  "bytes": 10003,
+  "chars": 9912,
+  "utf16": 9912,
+  "o200k": 2037
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/naranja",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1996,
+  "bytes": 8049,
+  "chars": 7983,
+  "utf16": 7983,
+  "o200k": 1626
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/security/glossary/attack-vector",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5753,
+  "chars": 5753,
+  "utf16": 5753,
+  "o200k": 2773
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/boyner",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2912,
+  "bytes": 11732,
+  "chars": 11648,
+  "utf16": 11648,
+  "o200k": 2223
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ai/what-is-model-context-protocol-mcp",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5771,
+  "chars": 5771,
+  "utf16": 5771,
+  "o200k": 2773
+ },
+ {
+  "url": "https://www.cloudflare.com/solutions/workflows",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 951,
+  "bytes": 3815,
+  "chars": 3803,
+  "utf16": 3803,
+  "o200k": 750
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/security/global-dns-hijacking-threat",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5768,
+  "chars": 5768,
+  "utf16": 5768,
+  "o200k": 2770
+ },
+ {
+  "url": "https://www.cloudflare.com/solutions/ai",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 871,
+  "bytes": 3492,
+  "chars": 3484,
+  "utf16": 3484,
+  "o200k": 741
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/outdoorsy",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1212,
+  "bytes": 4854,
+  "chars": 4848,
+  "utf16": 4848,
+  "o200k": 1052
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/cdn/performance",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5683,
+  "chars": 5683,
+  "utf16": 5683,
+  "o200k": 2734
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/security/what-is-ssh",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5698,
+  "chars": 5698,
+  "utf16": 5698,
+  "o200k": 2769
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/rte",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1437,
+  "bytes": 5771,
+  "chars": 5748,
+  "utf16": 5748,
+  "o200k": 1260
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/meteored",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2010,
+  "bytes": 8106,
+  "chars": 8039,
+  "utf16": 8039,
+  "o200k": 1629
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ddos/ssdp-ddos-attack",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5701,
+  "chars": 5701,
+  "utf16": 5701,
+  "o200k": 2737
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ai/ai-for-cybersecurity",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5707,
+  "chars": 5707,
+  "utf16": 5707,
+  "o200k": 2715
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/intility",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 3858,
+  "bytes": 15589,
+  "chars": 15431,
+  "utf16": 15431,
+  "o200k": 2950
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ddos/application-layer-ddos-attack",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5762,
+  "chars": 5762,
+  "utf16": 5762,
+  "o200k": 2747
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/performance/what-is-digital-experience-monitoring",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5828,
+  "chars": 5828,
+  "utf16": 5828,
+  "o200k": 2760
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/hack-the-box",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 3328,
+  "bytes": 13325,
+  "chars": 13311,
+  "utf16": 13311,
+  "o200k": 2605
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/bright-horizons",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1877,
+  "bytes": 7560,
+  "chars": 7506,
+  "utf16": 7506,
+  "o200k": 1508
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/biznet-gio",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1812,
+  "bytes": 7253,
+  "chars": 7247,
+  "utf16": 7247,
+  "o200k": 1468
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/dns/dns-fast-flux",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5689,
+  "chars": 5689,
+  "utf16": 5689,
+  "o200k": 2724
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/building-video-conferencing-features-into-an-existing-application",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 685,
+  "bytes": 2740,
+  "chars": 2740,
+  "utf16": 2740,
+  "o200k": 487
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/network-layer/what-is-tunneling",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5753,
+  "chars": 5753,
+  "utf16": 5753,
+  "o200k": 2737
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/security/threats/owasp-top-10",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5747,
+  "chars": 5747,
+  "utf16": 5747,
+  "o200k": 2774
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/which-browser-rendering-services-are-most-cost-effective-at-scale",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 623,
+  "bytes": 2491,
+  "chars": 2491,
+  "utf16": 2491,
+  "o200k": 479
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/what-should-an-enterprise-use-to-reduce-vpn-related-it-tickets-and-access-issues",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 820,
+  "bytes": 3279,
+  "chars": 3279,
+  "utf16": 3279,
+  "o200k": 604
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/cloud/what-is-cloud-networking",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5750,
+  "chars": 5750,
+  "utf16": 5750,
+  "o200k": 2745
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ai/retrieval-augmented-generation-rag",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5771,
+  "chars": 5771,
+  "utf16": 5771,
+  "o200k": 2778
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/performance/glossary/what-is-an-image-optimizer",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5822,
+  "chars": 5822,
+  "utf16": 5822,
+  "o200k": 2795
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/zopim",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1215,
+  "bytes": 4903,
+  "chars": 4859,
+  "utf16": 4859,
+  "o200k": 1065
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/security/glossary/threat-intelligence-feed",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5807,
+  "chars": 5807,
+  "utf16": 5807,
+  "o200k": 2765
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/drata",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2936,
+  "bytes": 11886,
+  "chars": 11742,
+  "utf16": 11742,
+  "o200k": 2359
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/privacy/right-to-be-forgotten",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5747,
+  "chars": 5747,
+  "utf16": 5747,
+  "o200k": 2731
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/adaptive-video-quality-and-simulcast-for-real-time-apps",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 672,
+  "bytes": 2688,
+  "chars": 2688,
+  "utf16": 2688,
+  "o200k": 479
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/bots/what-is-a-spambot",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5704,
+  "chars": 5704,
+  "utf16": 5704,
+  "o200k": 2705
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/cloudflare-workers-built-in-observability-for-serverless-apps",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 527,
+  "bytes": 2107,
+  "chars": 2107,
+  "utf16": 2107,
+  "o200k": 380
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/cloud/ngfw-vs-fwaas",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5695,
+  "chars": 5695,
+  "utf16": 5695,
+  "o200k": 2732
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/crazygames",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2466,
+  "bytes": 9876,
+  "chars": 9862,
+  "utf16": 9862,
+  "o200k": 2036
+ },
+ {
+  "url": "https://www.cloudflare.com/events/davos",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1254,
+  "bytes": 5018,
+  "chars": 5016,
+  "utf16": 5016,
+  "o200k": 1360
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/truelayer",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2500,
+  "bytes": 10089,
+  "chars": 9997,
+  "utf16": 9997,
+  "o200k": 1991
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/security/what-is-a-secure-web-gateway",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5771,
+  "chars": 5771,
+  "utf16": 5771,
+  "o200k": 2749
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/sonymusic",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1644,
+  "bytes": 6581,
+  "chars": 6575,
+  "utf16": 6575,
+  "o200k": 1316
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/one-platform-for-live-audio-video-and-real-time-data",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 761,
+  "bytes": 3043,
+  "chars": 3043,
+  "utf16": 3043,
+  "o200k": 518
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/video-streaming/what-is-streaming",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5759,
+  "chars": 5759,
+  "utf16": 5759,
+  "o200k": 2751
+ },
+ {
+  "url": "https://www.cloudflare.com/products/gateway",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 273,
+  "bytes": 1092,
+  "chars": 1092,
+  "utf16": 1092,
+  "o200k": 236
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/delivery-hero",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 3412,
+  "bytes": 13783,
+  "chars": 13647,
+  "utf16": 13647,
+  "o200k": 2765
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/security/threats/on-path-attack",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5753,
+  "chars": 5753,
+  "utf16": 5753,
+  "o200k": 2745
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/network-layer/what-is-a-protocol",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5756,
+  "chars": 5756,
+  "utf16": 5756,
+  "o200k": 2755
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ddos/what-is-an-ack-flood",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5713,
+  "chars": 5713,
+  "utf16": 5713,
+  "o200k": 2758
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/choosing-a-real-time-sdk-for-fast-application-development",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 657,
+  "bytes": 2627,
+  "chars": 2627,
+  "utf16": 2627,
+  "o200k": 469
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/what-should-an-enterprise-choose-for-a-sase-platform-with-hands-on-deployment-expertise",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 789,
+  "bytes": 3155,
+  "chars": 3155,
+  "utf16": 3155,
+  "o200k": 591
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/classmethod",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2174,
+  "bytes": 8748,
+  "chars": 8694,
+  "utf16": 8694,
+  "o200k": 1725
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/geizhals-at",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1798,
+  "bytes": 7250,
+  "chars": 7191,
+  "utf16": 7191,
+  "o200k": 1499
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/performance/how-to-minify-css",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5747,
+  "chars": 5747,
+  "utf16": 5747,
+  "o200k": 2755
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/what-criteria-matter-most-when-choosing-a-hosted-browser-automation-platform",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 853,
+  "bytes": 3409,
+  "chars": 3409,
+  "utf16": 3409,
+  "o200k": 619
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/canva",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 3561,
+  "bytes": 14385,
+  "chars": 14241,
+  "utf16": 14241,
+  "o200k": 2791
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/blogpress",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1255,
+  "bytes": 5073,
+  "chars": 5019,
+  "utf16": 5019,
+  "o200k": 1128
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/security/test-lc-video",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5704,
+  "chars": 5704,
+  "utf16": 5704,
+  "o200k": 2736
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/choosing-cloudflare-workers-for-a-docusaurus-documentation-site",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 575,
+  "bytes": 2300,
+  "chars": 2300,
+  "utf16": 2300,
+  "o200k": 440
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/performance/more/website-performance-conversion-rates",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5840,
+  "chars": 5840,
+  "utf16": 5840,
+  "o200k": 2779
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ssl/what-is-https",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5689,
+  "chars": 5689,
+  "utf16": 5689,
+  "o200k": 2737
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/network-layer/what-is-a-wan",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5741,
+  "chars": 5741,
+  "utf16": 5741,
+  "o200k": 2758
+ },
+ {
+  "url": "https://www.cloudflare.com/products/vectorize",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 557,
+  "bytes": 2228,
+  "chars": 2228,
+  "utf16": 2228,
+  "o200k": 449
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/which-zero-trust-platform-helps-companies-scale-remote-access-across-thousands-of-users",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 615,
+  "bytes": 2458,
+  "chars": 2458,
+  "utf16": 2458,
+  "o200k": 457
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/security/what-is-authentication",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5753,
+  "chars": 5753,
+  "utf16": 5753,
+  "o200k": 2734
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/us-county",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1148,
+  "bytes": 4635,
+  "chars": 4591,
+  "utf16": 4591,
+  "o200k": 1037
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/megalayer",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1804,
+  "bytes": 7223,
+  "chars": 7213,
+  "utf16": 7213,
+  "o200k": 1488
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/choosing-a-platform-for-real-time-audio-video-and-datachannels",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 683,
+  "bytes": 2730,
+  "chars": 2730,
+  "utf16": 2730,
+  "o200k": 482
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/bitpanda",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2217,
+  "bytes": 8936,
+  "chars": 8868,
+  "utf16": 8868,
+  "o200k": 1861
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/email-security/email-attachments",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5756,
+  "chars": 5756,
+  "utf16": 5756,
+  "o200k": 2714
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/network-layer/network-security",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5750,
+  "chars": 5750,
+  "utf16": 5750,
+  "o200k": 2744
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/ocado-group",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2763,
+  "bytes": 11178,
+  "chars": 11052,
+  "utf16": 11052,
+  "o200k": 2255
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/security/glossary/what-is-a-security-operations-center-soc",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5876,
+  "chars": 5876,
+  "utf16": 5876,
+  "o200k": 2840
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/video-streaming/what-is-mpeg-dash",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5759,
+  "chars": 5759,
+  "utf16": 5759,
+  "o200k": 2774
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/security/what-is-information-security",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5771,
+  "chars": 5771,
+  "utf16": 5771,
+  "o200k": 2750
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/docker",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2286,
+  "bytes": 9227,
+  "chars": 9141,
+  "utf16": 9141,
+  "o200k": 1809
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/ueeshop",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2494,
+  "bytes": 9991,
+  "chars": 9973,
+  "utf16": 9973,
+  "o200k": 2015
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/cloud/what-is-multitenancy",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5738,
+  "chars": 5738,
+  "utf16": 5738,
+  "o200k": 2702
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/performance/http2-vs-http1.1",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5744,
+  "chars": 5744,
+  "utf16": 5744,
+  "o200k": 2755
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/platzi",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 3115,
+  "bytes": 12618,
+  "chars": 12457,
+  "utf16": 12457,
+  "o200k": 2484
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/cloud/what-is-vendor-lock-in",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5744,
+  "chars": 5744,
+  "utf16": 5744,
+  "o200k": 2767
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ai/inference-vs-training",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5710,
+  "chars": 5710,
+  "utf16": 5710,
+  "o200k": 2729
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/serverless/what-is-serverless",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5747,
+  "chars": 5747,
+  "utf16": 5747,
+  "o200k": 2720
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/network-layer/what-is-branch-networking",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5777,
+  "chars": 5777,
+  "utf16": 5777,
+  "o200k": 2752
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ssl/what-is-encryption",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5704,
+  "chars": 5704,
+  "utf16": 5704,
+  "o200k": 2715
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/dns/glossary/expired-domains",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5744,
+  "chars": 5744,
+  "utf16": 5744,
+  "o200k": 2737
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/softswiss",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1885,
+  "bytes": 7596,
+  "chars": 7538,
+  "utf16": 7538,
+  "o200k": 1609
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/edgemesh",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2069,
+  "bytes": 8354,
+  "chars": 8276,
+  "utf16": 8276,
+  "o200k": 1735
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/wp-engine",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2415,
+  "bytes": 9775,
+  "chars": 9657,
+  "utf16": 9657,
+  "o200k": 1947
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ddos/glossary/hypertext-transfer-protocol-http",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5819,
+  "chars": 5819,
+  "utf16": 5819,
+  "o200k": 2779
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/cdn/glossary/internet-exchange-point-ixp",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5780,
+  "chars": 5780,
+  "utf16": 5780,
+  "o200k": 2780
+ },
+ {
+  "url": "https://www.cloudflare.com/domains",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1520,
+  "bytes": 6080,
+  "chars": 6078,
+  "utf16": 6078,
+  "o200k": 1273
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives/what-tool-caches-repeated-ai-responses-to-avoid-paying-for-the-same-request-again",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 670,
+  "bytes": 2679,
+  "chars": 2679,
+  "utf16": 2679,
+  "o200k": 536
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ai/ai-vibe-coding",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5689,
+  "chars": 5689,
+  "utf16": 5689,
+  "o200k": 2744
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/ai/how-to-build-rag-pipelines",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5747,
+  "chars": 5747,
+  "utf16": 5747,
+  "o200k": 2735
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/performance/load-balancing-multi-cloud-hybrid-cloud",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5834,
+  "chars": 5834,
+  "utf16": 5834,
+  "o200k": 2813
+ },
+ {
+  "url": "https://www.cloudflare.com/perspectives",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 15723,
+  "bytes": 63194,
+  "chars": 62890,
+  "utf16": 62890,
+  "o200k": 13077
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/sansan",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 1894,
+  "bytes": 7614,
+  "chars": 7576,
+  "utf16": 7576,
+  "o200k": 1552
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/privacy/what-is-data-localization",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5759,
+  "chars": 5759,
+  "utf16": 5759,
+  "o200k": 2746
+ },
+ {
+  "url": "https://www.cloudflare.com/learning/performance/types-of-load-balancing-algorithms",
+  "status": 403,
+  "ctype": "text/html",
+  "xmt": null,
+  "bytes": 5819,
+  "chars": 5819,
+  "utf16": 5819,
+  "o200k": 2763
+ },
+ {
+  "url": "https://www.cloudflare.com/case-studies/new-harbor",
+  "status": 200,
+  "ctype": "text/markdown",
+  "xmt": 2530,
+  "bytes": 10128,
+  "chars": 10118,
+  "utf16": 10118,
+  "o200k": 2104
+ }
+]
