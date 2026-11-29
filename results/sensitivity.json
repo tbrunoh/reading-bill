@@ -1,0 +1,111 @@
+{
+ "scoring_rule": {
+  "pooled_lean": {
+   "aria": {
+    "original": 0.8080536912751678,
+    "final": 0.8375838926174497
+   },
+   "md_markitdown": {
+    "original": 0.8080536912751678,
+    "final": 0.8442953020134228
+   },
+   "md_trafilatura": {
+    "original": 0.2,
+    "final": 0.20536912751677852
+   }
+  },
+  "deepseek": {
+   "n": 145,
+   "aria": {
+    "original": 0.8344827586206897,
+    "final": 0.8413793103448276
+   },
+   "rendered_html": {
+    "original": 0.8482758620689655,
+    "final": 0.8551724137931035
+   },
+   "served_html": {
+    "original": 0.8275862068965517,
+    "final": 0.8413793103448276
+   }
+  },
+  "claude": {
+   "n": 149,
+   "aria": {
+    "original": 0.8120805369127517,
+    "final": 0.8389261744966443
+   },
+   "served_html": {
+    "original": 0.8053691275167785,
+    "final": 0.8187919463087249
+   }
+  }
+ },
+ "phone_keys_from_tel_links": {
+  "balanced": 38,
+  "balanced_phone": 70,
+  "all": 273,
+  "all_phone": 456
+ },
+ "pairs": {
+  "total": 80,
+  "flagged": 16,
+  "chars_ratio_range": [
+   0.284325637910085,
+   3.670462156731413
+  ],
+  "clean": {
+   "text": {
+    "median": 1.4054763803069563,
+    "ci": [
+     1.242501056189269,
+     1.4942426926483614
+    ]
+   },
+   "aria": {
+    "median": 1.1568387553683142,
+    "ci": [
+     1.1010504201680673,
+     1.1964013198922534
+    ]
+   },
+   "html": {
+    "median": 1.022881376236912,
+    "ci": [
+     1.0065630593516492,
+     1.0474930362116992
+    ]
+   }
+  },
+  "clean_n": 64
+ },
+ "H1_local_pages": {
+  "pages": 296,
+  "share_of_readable": 0.07982740021574973,
+  "median_markup": 1982.5,
+  "median_premium": 380.0405094844358,
+  "markup_exceeds_premium": 0.8682432432432432
+ },
+ "random_strata_formats": {
+  "n": 2472,
+  "served_html": 24529.0,
+  "rendered_html": 38275.0,
+  "aria": 2129.5,
+  "md_markitdown": 2681.0,
+  "md_trafilatura": 368.0,
+  "visible_text": 701.5
+ },
+ "zero_text": {
+  "share": 0.11654094129605086,
+  "ethiopia": 0.2034908471690081,
+  "median_share_excluding": 0.025988702935876445
+ },
+ "H5_deep_only": {
+  "english": 0.18012310928958097,
+  "african": -0.21489736070381232
+ },
+ "markdown_served_by_cloudflare": {
+  "africa_md": 82,
+  "cloudflare": 72
+ }
+}

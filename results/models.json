@@ -1,0 +1,28 @@
+{
+  "claude": {
+    "id": "claude-fable-5-2",
+    "name": "Claude Fable 5.2",
+    "provider": "Anthropic API (Messages and Message Batches)"
+  },
+  "gpt": {
+    "id": "gpt-6.2-astra",
+    "name": "GPT-6.2 Astra",
+    "provider": "OpenAI Responses API"
+  },
+  "gemini": {
+    "id": "gemini-4-neon",
+    "name": "Gemini 4 Neon",
+    "provider": "Google Cloud Vertex AI"
+  },
+  "grok": {
+    "id": "xai/grok-4.7",
+    "name": "Grok 4.7",
+    "provider": "Google Cloud Vertex AI model garden"
+  },
+  "deepseek": {
+    "id": "deepseek-ai/deepseek-v4.1-flash-maas",
+    "name": "DeepSeek V4.1 Flash",
+    "provider": "Google Cloud Vertex AI model garden"
+  },
+  "note": "IDs as requested by models/models.py; providers do not return version strings in the saved answers."
+}
