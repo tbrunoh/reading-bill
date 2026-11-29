@@ -6,13 +6,15 @@
 
 Original research by [Tom Bruno](https://tbrunoh.github.io/), 28 November 2026. Read the report: [paper/The-Reading-Bill.pdf](paper/The-Reading-Bill.pdf) or the [web version](https://tbrunoh.github.io/reading-bill/).
 
+AI agents now browse, compare and act for people. Google's Tasks in Gemini, Meta's Muse, OpenAI's dots, Anthropic's Claude Duet and SpaceXSI's Grok Bot all launched for people in 2026; this study runs none of them and measures what any agent pays to read a page.
+
 ## Findings
 
 On the median page an agent reads in Africa, as served HTML, 98% of the tokens it pays for are markup. Language raises the agent's bill far less than it raises the words, platform explains more of the markup than country, and Cloudflare's token rule, applied to African text, undercounts by about a fifth.
 
 | | Result |
 |---|---|
-| Visible text on the median page | 2.2% of 20,730 served HTML tokens (100,351 pages, 18 countries) |
+| Visible text on the median page | Median share 2.2% (median page 20,730 served HTML tokens, median visible text 606; 100,351 pages, 18 countries) |
 | Language, same site, local against English | visible text 1.40x; agent bill 1.17x on the accessibility tree, 1.02x on raw HTML (80 verified pairs) |
 | Platform against country | platform explains 8.3% of markup variance, country 1.4%; median Wix page 351,807 tokens |
 | Format and accuracy | accessibility tree 83.8% correct at 7,972 tokens per correct answer; within the same model, raw HTML no more accurate at about 15 times the tokens per correct answer |
@@ -56,7 +58,7 @@ The author works at Google. This is personal research using public data and publ
 
 Tom Bruno (2026). *The Reading Bill: What It Costs an AI Agent to Read the African Web.* https://tbrunoh.github.io/reading-bill/
 
-Data and code: Tom Bruno (2026). The Reading Bill: What It Costs an AI Agent to Read the African Web (v1.0.1) [Data and code]. Zenodo. https://doi.org/10.5281/zenodo.24643514
+Data and code: Tom Bruno (2026). The Reading Bill: What It Costs an AI Agent to Read the African Web [Data and code]. Zenodo. https://doi.org/10.5281/zenodo.24643514
 
 ## Licence
 
