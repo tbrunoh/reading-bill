@@ -1,5 +1,7 @@
 # The Reading Bill
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24643514.svg)](https://doi.org/10.5281/zenodo.24643514)
+
 **What it costs an AI agent to read the African web, and who shapes the price.**
 
 Original research by [Tom Bruno](https://tbrunoh.github.io/), 28 November 2026. Read the report: [paper/The-Reading-Bill.pdf](paper/The-Reading-Bill.pdf) or the [web version](https://tbrunoh.github.io/reading-bill/).
@@ -53,6 +55,8 @@ The author works at Google. This is personal research using public data and publ
 ## Cite
 
 Tom Bruno (2026). *The Reading Bill: What It Costs an AI Agent to Read the African Web.* https://tbrunoh.github.io/reading-bill/
+
+Data and code: Tom Bruno (2026). The Reading Bill: results and code. Zenodo. https://doi.org/10.5281/zenodo.24643514
 
 ## Licence
 
