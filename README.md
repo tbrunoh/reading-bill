@@ -17,7 +17,7 @@ On the median page an agent reads in Africa, as served HTML, 98% of the tokens i
 | Characters divided by four (Cloudflare's header on English pages) | overcounts English by 18%, undercounts African text by 21%; for Amharic the real count is 5.8x the estimate |
 | Pages that returned nothing usable | 16.3% of African pages; markdown on request 1.9% in Africa, 1.8% on comparators |
 
-Registered hypotheses: H1 Supported, H2 Rejected, H3 Supported, H4 Supported, H5 Supported, H6 Rejected. The registration, its timing and every change from the original plan are described in the report.
+Registered hypotheses: H1 Supported, H2 Rejected, H3 Supported, H4 Supported, H5 Supported, H6 Rejected. The retrospective registration is on the [Open Science Framework](https://osf.io/rw76s); its timing and every change from the original plan are described there and in the report.
 
 ## Five layers
 
