@@ -56,7 +56,7 @@ The author works at Google. This is personal research using public data and publ
 
 Tom Bruno (2026). *The Reading Bill: What It Costs an AI Agent to Read the African Web.* https://tbrunoh.github.io/reading-bill/
 
-Data and code: Tom Bruno (2026). The Reading Bill: results and code. Zenodo. https://doi.org/10.5281/zenodo.24643514
+Data and code: Tom Bruno (2026). The Reading Bill: What It Costs an AI Agent to Read the African Web (v1.0.1) [Data and code]. Zenodo. https://doi.org/10.5281/zenodo.24643514
 
 ## Licence
 
