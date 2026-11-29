@@ -1,0 +1,12 @@
+{
+ "en": {"title": "Mama Neema Tailoring", "intro": "We make and repair clothes for the whole family in Kisumu. Bring your own fabric or choose from our selection of kitenge and kanga.",
+        "items": [["School uniform, full set", "KES 1,800"], ["Kitenge dress, made to measure", "KES 2,500"], ["Trouser hemming", "KES 200"]],
+        "phone_label": "Call or WhatsApp", "phone": "+254 712 345 678",
+        "hours_label": "Opening hours", "hours": [["Monday to Friday", "8:00 to 18:00"], ["Saturday", "9:00 to 14:00"], ["Sunday", "Closed"]],
+        "price_label": "Price list", "item_label": "Service", "cost_label": "Price"},
+ "sw": {"title": "Ushonaji wa Mama Neema", "intro": "Tunashona na kurekebisha nguo za familia nzima hapa Kisumu. Leta kitambaa chako au uchague kutoka kwenye vitenge na kanga zetu.",
+        "items": [["Sare ya shule, seti kamili", "KES 1,800"], ["Gauni la kitenge, kwa vipimo vyako", "KES 2,500"], ["Kupunguza urefu wa suruali", "KES 200"]],
+        "phone_label": "Piga simu au tuma WhatsApp", "phone": "+254 712 345 678",
+        "hours_label": "Saa za kazi", "hours": [["Jumatatu hadi Ijumaa", "Saa 2:00 asubuhi hadi saa 12:00 jioni"], ["Jumamosi", "Saa 3:00 asubuhi hadi saa 8:00 mchana"], ["Jumapili", "Tumefunga"]],
+        "price_label": "Orodha ya bei", "item_label": "Huduma", "cost_label": "Bei"}
+}

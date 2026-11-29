@@ -1,0 +1,74 @@
+[
+ {
+  "file": "blocks_page-en",
+  "html_tok": 19778,
+  "text_tok": 152,
+  "markup_tok": 19626,
+  "text_share": 0.008,
+  "chars_div4": 18174,
+  "qwen_html": 20538
+ },
+ {
+  "file": "blocks_page-sw",
+  "html_tok": 19839,
+  "text_tok": 209,
+  "markup_tok": 19630,
+  "text_share": 0.011,
+  "chars_div4": 18195,
+  "qwen_html": 20619
+ },
+ {
+  "file": "elementor_page-en",
+  "html_tok": 11242,
+  "text_tok": 122,
+  "markup_tok": 11120,
+  "text_share": 0.011,
+  "chars_div4": 9041,
+  "qwen_html": 12289
+ },
+ {
+  "file": "elementor_page-sw",
+  "html_tok": 11322,
+  "text_tok": 173,
+  "markup_tok": 11149,
+  "text_share": 0.015,
+  "chars_div4": 9063,
+  "qwen_html": 12378
+ },
+ {
+  "file": "elementor_tt5_page-en",
+  "html_tok": 23113,
+  "text_tok": 154,
+  "markup_tok": 22959,
+  "text_share": 0.007,
+  "chars_div4": 20849,
+  "qwen_html": 24453
+ },
+ {
+  "file": "elementor_tt5_page-sw",
+  "html_tok": 23176,
+  "text_tok": 205,
+  "markup_tok": 22971,
+  "text_share": 0.009,
+  "chars_div4": 20871,
+  "qwen_html": 24548
+ },
+ {
+  "file": "woo_product-en",
+  "html_tok": 29052,
+  "text_tok": 295,
+  "markup_tok": 28757,
+  "text_share": 0.01,
+  "chars_div4": 25794,
+  "qwen_html": 30442
+ },
+ {
+  "file": "woo_product-sw",
+  "html_tok": 29135,
+  "text_tok": 338,
+  "markup_tok": 28797,
+  "text_share": 0.012,
+  "chars_div4": 25808,
+  "qwen_html": 30547
+ }
+]
