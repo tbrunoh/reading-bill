@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: "The Reading Bill: What It Costs an AI Agent to Read the African Web"
+type: dataset
+authors:
+  - family-names: Bruno
+    given-names: Tom
+    website: https://tbrunoh.github.io/
+date-released: 2026-11-28
+url: https://tbrunoh.github.io/reading-bill/
+repository-code: https://github.com/tbrunoh/reading-bill
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - AI agents
+  - tokens
+  - African web
+  - HTTP Archive
+  - accessibility tree
+  - markdown for agents
+  - token estimation
+preferred-citation:
+  type: report
+  title: "The Reading Bill: What It Costs an AI Agent to Read the African Web"
+  authors:
+    - family-names: Bruno
+      given-names: Tom
+  year: 2026
+  url: https://tbrunoh.github.io/reading-bill/
