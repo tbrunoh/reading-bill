@@ -46,7 +46,7 @@ Raw page captures are not redistributed; the crawler can collect new ones, thoug
 
 ## The crawler
 
-The crawler used a mobile Chrome user agent ending in `ReadingBillResearch/1.0 (+https://tbrunoh.github.io/reading-bill/)`. It opened each sampled page from Johannesburg on 29 November 2026 (UTC), rechecked 522 from the United States, and obeyed robots.txt for its own name and for all crawlers. It is not running now. Questions: tom@tbrunoh.net.
+The crawler used a mobile Chrome user agent ending in `ReadingBillResearch/1.0 (+https://tbrunoh.github.io/reading-bill/)`. It opened each sampled page from Johannesburg on 29 November 2026 (UTC), rechecked 522 from the United States, and obeyed robots.txt for its own name and for all crawlers. It is not running now. Questions about the crawler: [Contact](mailto:maintainers@korext.com)
 
 ## Scope and conflicts
 

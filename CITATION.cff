@@ -6,10 +6,10 @@ authors:
   - family-names: Bruno
     given-names: Tom
     website: "https://tbrunoh.github.io/"
-date-released: "2026-11-28"
+date-released: "2026-11-29"
 url: "https://tbrunoh.github.io/reading-bill/"
 abstract: "Original research on what AI agents pay, in tokens, to read the websites people in Africa use. The study measured 100,351 pages on 48,735 local websites in 18 African countries from the HTTP Archive, opened 4,431 pages in a real browser from Johannesburg, built the same page four ways in WordPress, audited Cloudflare's token estimate, and collected 11,143 answers from five AI models to 735 questions about real pages. On the median page an agent reads in Africa, as served HTML, 98% of the tokens are markup. Language raises the agent's bill far less than it raises the words, platform explains about 6 times as much markup variation as country, the accessibility tree answers as accurately as raw HTML with about one fifteenth of the tokens per correct answer, and Cloudflare's characters divided by four rule undercounts African text by 21% and overcounts English by 18%. This archive holds the report (paper/The-Reading-Bill.pdf), aggregate results, scored model answers and the code. Retrospective registration: https://osf.io/rw76s"
-version: 1.0.1
+version: 1.0.2
 doi: 10.5281/zenodo.24643514
 repository-code: "https://github.com/tbrunoh/reading-bill"
 license: CC-BY-4.0
