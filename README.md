@@ -58,9 +58,9 @@ The author works at Google. This is personal research using public data and publ
 
 ## Cite
 
-Tom Bruno (2026). *The Reading Bill: On the median African web page, 98% of the HTML an AI agent reads is markup.* https://tbrunoh.github.io/reading-bill/
+Tom Bruno (2026). *On the median African web page, 98% of the HTML an AI agent reads is markup, not text.* https://tbrunoh.github.io/reading-bill/
 
-Data and code: Tom Bruno (2026). The Reading Bill: On the median African web page, 98% of the HTML an AI agent reads is markup [Data and code]. Zenodo. https://doi.org/10.5281/zenodo.24643514
+Data and code: Tom Bruno (2026). On the median African web page, 98% of the HTML an AI agent reads is markup, not text [Data and code]. Zenodo. https://doi.org/10.5281/zenodo.24643514
 
 ## Licence
 
